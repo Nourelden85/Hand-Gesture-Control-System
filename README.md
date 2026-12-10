@@ -41,7 +41,7 @@ Hand-Gesture/
 1. **Clone the repository:**
 
    ```
-   git clone https://github.com/YOUR_USERNAME/hand-gesture-control.git
+   git clone https://github.com/Nourelden85/hand-gesture-control.git
    cd hand-gesture-control
 
    ```
